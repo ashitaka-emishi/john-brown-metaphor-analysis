@@ -12,6 +12,7 @@ evidence.
 - Evidence matrix
 - Paper scaffold
 - Bibliography
+- Goal 20 completion audit and textual-variant notes
 
 ## Required Artifacts
 
@@ -22,6 +23,10 @@ evidence.
 ## Completion Criteria
 
 - Material quotations are verified.
+- Draft-level use of `SRC-0010` prison-letter extracts explicitly states the
+  posthumous/excerpted AASS printed-witness caveat.
+- Any quotation or close reading from `SRC-0020` is checked against the
+  manuscript image, not only the exhibit transcription.
 - The paper follows the approved scope and thesis.
 - Counterevidence and limitations are represented.
 - Brown's self-representation is not conflated with reception.

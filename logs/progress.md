@@ -175,6 +175,80 @@ checked against preserved source witnesses.
 - `.venv/bin/pytest` passed with 11 tests.
 - `git diff --check` passed.
 
+### 2026-07-29 - Goal 20 source-substitution gate resolved
+
+- Scholar approved the recommendation to use `SRC-0010`, the 1860 American
+  Anti-Slavery Society pamphlet, as the working quotation witness for
+  prison-letter extracts in Goal 30 with an explicit posthumous/excerpted
+  printed-witness caveat.
+- Updated `research/notes/segmentation-notes.md`,
+  `research/notes/textual-variant-notes.md`,
+  `research/notes/goal-20-completion-audit.md`, and
+  `research/notes/source-substitution-log.md` to mark `PASS-0005` through
+  `PASS-0015` cleared for coding at the approved witness level.
+- Updated `research/data/source-register.csv` status for `SRC-0010` from a
+  human-gate status to approved working-witness status.
+- Added `METH-0026` and `INT-0007` to record the human approval gate.
+
+### 2026-07-29 - SRC-0020 Stearns letter acquired
+
+- Acquired `SRC-0020`, `Letter from John Brown to Mary E. Stearns, 1859
+  November 29`, from the Tufts exhibit `The Magnet and the Iron: John Brown
+  and George L. Stearns`.
+- Preserved the Tufts exhibit HTML, IIIF image-info JSON, full-resolution
+  manuscript JPEG, raw manifest, normalized exhibit transcription, and
+  normalized checksum.
+- Visually spot-checked the manuscript image against key exhibit-transcription
+  wording, including date/addressee, public-murder language, and requested
+  enslaved attendants.
+- Added the source to `research/data/source-register.csv` and
+  `research/notes/corpus-report.md`.
+- Added `PASS-0021` to `research/notes/segmentation-notes.md` and updated
+  `research/notes/textual-variant-notes.md` and
+  `research/notes/goal-20-completion-audit.md`.
+- Added `METH-0027` and `INT-0008` to record the human-directed corpus
+  improvement.
+- `.venv/bin/python -m john_brown_research validate` passed.
+- `.venv/bin/pytest` passed with 11 tests.
+- `git diff --check` passed.
+- After variant-locator corrections, `.venv/bin/python -m
+  john_brown_research validate`, `.venv/bin/pytest`, and `git diff --check`
+  passed again.
+
+### 2026-07-29 - Local ignored corpus master list
+
+- Added `research/notes/local-ignored-corpus-files.md` as the master inventory
+  for corpus artifacts that exist locally but are excluded by `.gitignore`.
+- Listed ignored raw and normalized artifacts by `SRC-` ID, with public
+  source/reacquisition pointers and source-status notes.
+- Documented tracked exceptions for `SRC-0019`, where the scholar previously
+  approved force-tracking item-level raw and normalized files.
+- Cross-referenced the new inventory from `research/notes/corpus-report.md`
+  for `SRC-0020`.
+- Added `METH-0028` and `INT-0009` to record the corpus-management decision.
+- `.venv/bin/python -m john_brown_research validate` passed.
+- `.venv/bin/pytest` passed with 11 tests.
+- `git diff --check` passed.
+
+### 2026-07-29 - Goal 20 refinements carried forward
+
+- Added Goal 20 carry-forward refinements to
+  `goals/30-metaphor-and-symbolic-language-coding.md`,
+  `goals/50-draft-paper.md`, and `goals/70-final-publication.md`.
+- Goal 30 now explicitly limits `SRC-0010` prison-letter coding to the
+  approved posthumous/excerpted AASS printed-witness level and requires a stop
+  for claims needing exact original wording, complete letter context, or
+  variant sequence.
+- Goal 50 now requires draft-level caveats for `SRC-0010` and image-checking
+  for `SRC-0020` quotation or close reading.
+- Goal 70 now requires publication audit coverage for any local-only ignored
+  corpus artifacts used for verification.
+- Added `METH-0029` and `INT-0010` to record the human-directed carry-forward
+  update.
+- `.venv/bin/python -m john_brown_research validate` passed.
+- `.venv/bin/pytest` passed with 11 tests.
+- `git diff --check` passed.
+
 ### 2026-07-21 - Post-Goal 10 source-access next steps
 
 - Checkpoint scope: work the next step for each of the three unresolved source
@@ -462,3 +536,64 @@ checked against preserved source witnesses.
   directory.
 - `git diff --check` passed.
 - Final stop condition reached: corpus-approval human gate.
+
+### 2026-07-28 - SRC-0019 relevance triage
+
+- The scholar reported manually transcribing page 1 of `SRC-0019`,
+  `Correspondence and Map, John Brown to Seth Thompson, January 4, 1836`.
+- The scholar did not transcribe the remaining pages because they appeared not
+  relevant to the research question and characterized the document as looking
+  like a bill of sale or land transaction.
+- Recorded this as a human relevance judgment in
+  `case-study/process-events.csv` and `case-study/intervention-log.csv`.
+- Working assessment: retain `SRC-0019` as a preserved Tier 1 formation-period
+  business/provenance witness, but do not advance it for thesis-bearing
+  metaphor, biblical allusion, or typology coding without a later reason to
+  revisit it.
+
+### 2026-07-28 - SRC-0019 transcription status update
+
+- Confirmed the scholar saved page 1 transcription text in
+  `research/corpus/primary/normalized/SRC-0019-auc-028-0053-correspondence-map-brown-thompson-1836-ocr.txt`.
+- Updated the normalized file header and page markers to distinguish the human
+  page 1 transcription from untranscribed pages 2-7.
+- Updated `research/notes/corpus-report.md`,
+  `case-study/process-events.csv`, and `case-study/intervention-log.csv` to
+  record partial transcription and low-relevance triage.
+- Refreshed the normalized transcription checksum.
+- `.venv/bin/python -m john_brown_research validate` passed.
+- `.venv/bin/pytest` passed with 11 tests.
+- `git diff --check` passed.
+
+### 2026-07-28 - Goal 20 segmentation checkpoint
+
+- Established passage locator conventions in
+  `research/notes/passage-locator-conventions.md`.
+- Created `research/notes/segmentation-notes.md` with `PASS-0001` through
+  `PASS-0020` covering selected Provisional Constitution passages, AASS
+  prison-letter extracts, Brown's last speech, last-speech variant witnesses,
+  and the deferred-low-relevance `SRC-0019` passage.
+- Created `research/notes/textual-variant-notes.md` to preserve last-speech
+  witness variants and the source-status caveat for prison-letter extracts.
+- Rendered and visually checked selected `SRC-0010` PDF page images for
+  Brown's last speech and prison-letter passages.
+- Updated `research/data/source-register.csv` verification statuses to
+  distinguish page-image-checked, variant, discovery-only, deferred, and
+  human-gate sources.
+- Visually checked the selected `SRC-0002` Provisional Constitution page-image
+  anchors for `PASS-0001` through `PASS-0004` and updated their status from
+  page-image-located to page-image-checked.
+- Corrected and tightened last-speech variant locators: `SRC-0016` is now
+  located at PDF pp. 106-107 / printed pp. 94-95, and `SRC-0013` and
+  `SRC-0017` are located on PDF page 1 of their respective newspaper scans.
+- Added `research/notes/goal-20-completion-audit.md`, marking Goal 20
+  substantially complete but open at the prison-letter source-substitution
+  gate.
+- Human gate identified: before Goal 30 thesis-bearing coding of
+  prison-letter passages, the scholar must decide whether `SRC-0010`, the
+  posthumous AASS printed pamphlet, may serve as the working quotation witness
+  with caveat, or whether corresponding autograph manuscript images must be
+  manually transcribed first.
+- `.venv/bin/python -m john_brown_research validate` passed.
+- `.venv/bin/pytest` passed with 11 tests.
+- `git diff --check` passed.

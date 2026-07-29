@@ -26,6 +26,14 @@ locatable passages suitable for coding.
 - No uncertain wording is used as settled source text.
 - `python -m john_brown_research validate` and `pytest` pass.
 
+## Closeout
+
+Closed on 2026-07-29. See
+`research/notes/goal-20-completion-audit.md` for the completion audit,
+`research/notes/segmentation-notes.md` for `PASS-0001` through `PASS-0021`,
+and `research/notes/textual-variant-notes.md` for witness caveats and variant
+notes.
+
 ## Stop Conditions
 
 Stop if a material quotation cannot be verified, provenance is uncertain,
