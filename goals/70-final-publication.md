@@ -25,6 +25,10 @@ claiming finality before human approval.
 - HTML and PDF render successfully where Quarto and TeX are available.
 - Source, quotation, citation, claim, and review audits have no unresolved
   critical failures.
+- The publication audit confirms that any local-only ignored corpus artifacts
+  used for verification are documented in
+  `research/notes/local-ignored-corpus-files.md` and are not copied into
+  public outputs without item-level rights approval.
 - Restricted or unapproved source files are not copied into public outputs.
 - `python -m john_brown_research validate`, `pytest`, and publication renders
   pass or blocks are reported.

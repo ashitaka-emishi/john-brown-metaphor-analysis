@@ -262,14 +262,16 @@ reported statements or testimony that require locator-level verification.
 
 ## SRC-0019 - Brown to Seth Thompson, 1836-01-04
 
-Checkpoint date: 2026-07-21
+Checkpoint date: 2026-07-21; updated 2026-07-28
 
 Acquisition status: acquired through human-mediated AUC RADAR access after the
 scholar completed the CAPTCHA flow and supplied the PDF, citation, metadata,
 and rights statement. The raw PDF is tracked in the repository because the
 scholar supplied item-level `NO COPYRIGHT - UNITED STATES` metadata. Initial
 embedded-text extraction produced only form-feed characters; a later Tesseract
-OCR pass created noisy discovery text.
+OCR pass created noisy discovery text. On 2026-07-28, the scholar manually
+transcribed page 1 in the normalized OCR/transcription file and triaged the
+remaining pages as low relevance to the current research question.
 
 Source: `Correspondence and Map, John Brown to Seth Thompson, January 4, 1836`,
 Robert W. Woodruff Library of the Atlanta University Center, Inc.,
@@ -288,8 +290,9 @@ Normalized derivative:
 
 The original normalized derivative is a placeholder created by `pdftotext`; it
 is not a usable transcription. The `-ocr.txt` file was generated with
-Tesseract 5.5.2 from 300 DPI `pdftoppm` page renders. It is machine OCR only,
-not a verified transcription.
+Tesseract 5.5.2 from 300 DPI `pdftoppm` page renders, then revised by the
+scholar to include a manual page 1 transcription. Pages 2-7 remain
+untranscribed after relevance triage.
 
 Provenance and rights:
 
@@ -308,16 +311,20 @@ Verification caveats:
 
 - Codex did not access AUC through stored credentials or captured browser
   state; the scholar performed the CAPTCHA-gated step and supplied the file.
-- The OCR is noisy on handwritten pages and more legible on the typed dealer
-  notes on pages 4 and 5.
-- A manual transcription or corrected OCR must be verified against the PDF page
-  images before any quotation, passage segmentation, or coding.
+- The initial OCR was noisy on handwritten pages and more legible on the typed
+  dealer notes on pages 4 and 5.
+- Page 1 is a human transcription but remains quote-unverified until checked
+  against the PDF page image for final citation.
+- Pages 2-7 were not transcribed because the scholar judged them low relevance
+  for the metaphor, biblical allusion, and religious typology question.
 - This acquisition clears access only for `auc.028.0053`; it does not establish
   permission or rights status for other AUC objects.
 
 Permitted next use:
 
-Use this as a Tier 1 formation/baseline witness for Goal 20 transcription
+Use this as a Tier 1 formation/baseline witness and negative/relevance-triage
+case. Do not advance it for thesis-bearing metaphor, biblical allusion, or
+religious typology coding unless a later review identifies relevant language.
 correction, verification, and segmentation. The OCR may support discovery and
 navigation only; do not quote or code it until page-image verification is
 complete.
@@ -346,6 +353,53 @@ Permitted next use:
 Use `SRC-0010` in Goal 20 as a stronger public witness than modern web
 derivative pages for the courtroom-address branch, with posthumous publication
 and editorial-framing caveats.
+
+Goal 20 update, 2026-07-29: The scholar approved `SRC-0010` as the working
+quotation witness for prison-letter extracts in Goal 30, with an explicit
+posthumous printed excerpt caveat. This clears `PASS-0005` through
+`PASS-0015` for coding at the approved witness level. Stronger autograph or
+manuscript-image witnesses remain preferred for exact-wording, complete-letter,
+or variant-sequence claims.
+
+## SRC-0020 - Letter from John Brown to Mary E. Stearns
+
+Checkpoint date: 2026-07-29
+
+Acquisition status: acquired as Tufts exhibit page, IIIF image-info JSON, and
+full-resolution JPEG manuscript image; normalized as repository/exhibit
+transcription.
+
+Source: `Letter from John Brown to Mary E. Stearns, 1859 November 29`, in
+Tufts' `The Magnet and the Iron: John Brown and George L. Stearns` exhibit.
+Tufts identifies West Virginia State Archives as source and states that the
+image is courtesy of the West Virginia State Archives, John Brown/Boyd B.
+Stutler Collection.
+
+Verification caveats:
+
+- The Tufts exhibit provides a full transcription and a manuscript image; key
+  wording was visually spot-checked against the image during acquisition.
+- The normalized text is not yet a line-by-line diplomatic transcription.
+- Tufts' source URL points to a West Virginia Archives page that was preserved
+  as cited metadata but not successfully fetched directly during acquisition.
+- Other web records for similar or related Stearns materials differ in date or
+  access status; do not merge them silently with this witness.
+
+Permitted next use:
+
+Use `SRC-0020` as a strong prison-period manuscript-image witness for Brown's
+approaching-death language, especially the rejection of "mock" or
+"hypocritical prayers," public-murder wording, and the requested presence of
+enslaved children and an enslaved mother. Exact quotation should still be
+checked against the acquired image before publication.
+
+Local ignored-file note:
+
+The local raw image, exhibit HTML, IIIF metadata, manifest, normalized
+transcription, and normalized checksum are intentionally ignored by the
+repository's corpus ignore rules. See
+`research/notes/local-ignored-corpus-files.md` for the master inventory and
+reacquisition pointers.
 
 ## SRC-0013 - The New York Times, 1859-11-03
 
